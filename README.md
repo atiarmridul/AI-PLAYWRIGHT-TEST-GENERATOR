@@ -1,5 +1,10 @@
 # AI-Powered Playwright Test Generator
 
+[![License: ISC](https://img.shields.io/badge/License-ISC-blue.svg)](https://opensource.org/licenses/ISC)
+[![Node.js Version](https://img.shields.io/badge/node-%3E%3D18-green.svg)](https://nodejs.org)
+[![Playwright](https://img.shields.io/badge/playwright-%3E%3D1.58.2-blue.svg)](https://playwright.dev/)
+[![OpenAI](https://img.shields.io/badge/OpenAI-SDK-orange.svg)](https://openai.com/)
+
 ![AI-Powered Playwright Test Generator infographic](assets/project-infographic.png)
 
 This repository is a small proof-of-concept for generating Playwright UI tests from a real webpage. It combines browser automation, DOM extraction, and an OpenAI model to create a starter test file that can be reviewed, edited, and run with Playwright.
